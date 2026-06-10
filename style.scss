@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+.main-header {
+    display: grid;
+    grid-template-columns: auto 1fr auto auto auto;
+    gap: 20px;
+    align-items: center;
+    padding: 10px 20px;
+}
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #82BA01;
+}
